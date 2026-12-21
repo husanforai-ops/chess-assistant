@@ -33,6 +33,7 @@ jobs:
           set -e
           git clone --depth 1 https://github.com/official-stockfish/Stockfish.git /tmp/stockfish
           cd /tmp/stockfish/src
+          sed -i 's/-lpthread//g' Makefile
           NDK="$ANDROID_SDK_ROOT/ndk/26.3.11579264"
           TOOLCHAIN="$NDK/toolchains/llvm/prebuilt/linux-x86_64/bin"
           export CXX="$TOOLCHAIN/aarch64-linux-android26-clang++"
