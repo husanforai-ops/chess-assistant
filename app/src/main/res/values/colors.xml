@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bw_black">#FF000000</color>
+    <color name="bw_black_panel">#E6000000</color>
+    <color name="bw_white">#FFFFFFFF</color>
+    <color name="bw_gray_muted">#FFBBBBBB</color>
+</resources>
